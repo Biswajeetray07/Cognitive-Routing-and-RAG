@@ -3,5 +3,5 @@ langgraph
 faiss-cpu
 python-dotenv
 langchain-groq
-python-dotenv
 sentence-transformers
+pydantic
