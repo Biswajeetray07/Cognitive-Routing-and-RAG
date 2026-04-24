@@ -81,6 +81,10 @@ def draft_post(state: GraphState):
     - Be bold, assertive, and unapologetically opinionated.
     - The post MUST be under 280 characters. No exceptions.
     - Do NOT include any explanation, commentary, or text outside the JSON.
+    - Do NOT use hashtags.
+    - Avoid exaggerated or marketing-style language.
+    - Avoid making unrealistic or exaggerated claims; keep arguments grounded in plausible facts.
+    - Write like a confident, opinionated human — not promotional or hype-driven.
 
     Topic: {topic}
     Real-World Context: {context}
